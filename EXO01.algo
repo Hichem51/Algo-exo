@@ -1,0 +1,144 @@
+    //exo01   Write pseudocode to display numbers from 1 to 10 using a loop.
+ALGORITHM EXO_01
+VAR
+    i : INTEGER;
+BEGIN
+    
+    FOR i FROM 1 TO 10 STEP 1 DO
+         
+         write(i);
+
+    END_FOR
+
+END
+
+
+
+//exo02   Write pseudocode to calculate the sum of numbers from 1 to 50.
+
+
+ALGORITHM EXO_02
+VAR
+     sum: INTEGER;
+BEGIN
+
+    sum = 0;
+    FOR i FROM 1 TO 50 STEP 1 DO
+
+        sum := sum+i ;
+
+    END_FOR
+
+    write(sum);
+
+END
+
+
+//exo03   Write pseudocode to calculate the sum of even numbers from 1 to 20.
+
+
+ALGORITHM EXO_03
+VAR
+     i,sum :INTEGER ;
+BEGIN
+
+    sum=0 ;
+
+    FOR i FROM 1 TO 20 STEP 1  DO
+
+     IF (i % 2==0) THEN
+         sum=sum+i ;
+     END_IF
+
+    END_FOR 
+ 
+    write(sum);
+ 
+END
+
+//exo04   Write pseudocode to calculate the sum of odd numbers from 1 to 30.
+
+ALGORITHM EXO_04
+VAR
+    i,sum :INTEGER ;
+BEGIN
+
+    sum=0 ;
+
+    FOR i FROM 1 TO 30 STEP 1  DO
+
+     IF (i % 2 <> 0) THEN
+         sum=sum+i ;
+     END_IF
+
+    END_FOR 
+ 
+    write(sum);
+END
+
+//exo05   Write pseudocode to find the largest of two numbers using a condition.
+
+ALGORITHM EXO_05
+VAR
+    A,N : INTEGER ;
+BEGIN   
+     write("give the first numbers");
+     read(A);
+     write("give the second numbers");
+     read(N)
+
+    IF (A<N) THEN
+        write(N, "is the largest number");
+    ELSE
+        write(A,"is the largest number");
+    END_IF    
+END
+
+
+
+//exo06  Write pseudocode to find the largest of three numbers using conditions.
+ALGORITHM exo_06
+VAR
+    A,N,B : INTEGER ;
+BEGIN
+     write("give the first numbers");
+     read(A);
+     write("give the second numbers");
+     read(N);
+     write("give the third numbers");
+     read(B);
+
+    IF (A>B and A>N) THEN
+        write(A,"is the largest number");
+    ELSE_IF (N>A and N>B) THEN
+         write(N,"is the largest number");
+    ELSE
+         write(B,"is the largest number");
+    END_IF
+END
+
+//exo07  Write pseudocode to calculate the sum of numbers divisible by 3 between 1 and 60.
+
+ALGORITHM EXO_07
+VAR
+    i,sum :INTEGER ;
+BEGIN
+
+     sum=0 ;
+
+    FOR i FROM 1 TO 60 STEP 1  DO
+
+     IF (i % 3==0) THEN
+         sum=sum+i ;
+     END_IF
+
+    END_FOR 
+ 
+         write(sum);
+ 
+END
+
+
+
+
+
